@@ -47,12 +47,12 @@ export const projects = [
   {
     id: "meow-or-never",
     title: "Meow or Never",
-    date: "96 hour game jam (July 2026)",
+    date: "96 hour game jam (july 2026)",
     summary:
-      "A game where you rush to deliver a goodbye letter to your cat friend in your makeshift cardboard car! Made entirely in 4 days!",
+      "A game where you rush to deliver a goodbye letter to your cat friend in your makeshift cardboard car! Made solo in 96 hours!",
     tags: { unity: "blue", "game dev": "yellow", blender: "green" },
     description: [
-      "A cool little 3D cat driving game I made solo for the GMTK game jam 2026!",
+      "A 3D cat driving game I made solo in 96 hours for the GMTK Game Jam 2026.",
       "Two cats named Cloud and Bean are close friends that live in log houses deep in the forest. One day when Bean arrives to their usual hangout spot, Cloud is nowhere to be found. After searching, Bean finds a mysterious sticky note from Cloud: \"I'm sorry I couldn't say goodbye. I'm leaving today at 8am\" Bean realizes that Cloud is moving away with his human and plans to deliver a letter to say goodbye. He writes a letter, makes his own car out of cardboard and sets out to give Cloud his letter and say goodbye! As the time counts down towards Cloud's flight, Bean has to hurry to make it in time while being careful with his fragile cardboard car.",
     ],
     links: [
@@ -72,7 +72,7 @@ export const projects = [
   {
     id: "otter-nonsense",
     title: "Otter Nonsense",
-    date: "24 hour hackathon (Oct 2026)",
+    date: "24 hour hackathon (october 2026)",
     summary:
       "A chill game where you play as otters and hang out with your friends in an open world!",
     badge: "stormhacks 2026 winner",
@@ -93,7 +93,7 @@ export const projects = [
   {
     id: "blindsight",
     title: "BlindSight",
-    date: "36 hour hackathon (Sept 2026)",
+    date: "36 hour hackathon (september 2026)",
     summary:
       "A haptic object detection belt for the visually impaired accompanied by an assitant mobile app to describe surroundings.",
     tags: { electronics: "blue", ai: "lavender" },
@@ -114,7 +114,7 @@ export const projects = [
   {
     id: "duckshot",
     title: "DuckShot",
-    date: "2 day game jam (Nov 2026)",
+    date: "2 day game jam (november 2026)",
     summary:
       "A silly target-shooting game where you try to shoot as many rubber ducks as you can in a limited amount of time!",
     tags: { godot: "blue", "game dev": "yellow", blender: "green" },
