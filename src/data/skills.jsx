@@ -45,17 +45,8 @@ export const skillGroups = [
         image: "blender.png",
         description: (
           <>
-            I learned Blender in a week and made a{" "}
-            <a
-              className="u-link"
-              href="https://www.youtube.com/watch?v=PrsdolVF56Y"
-              target="_blank"
-              rel="noopener"
-            >
-              Youtube video
-            </a>{" "}
-            on it! I also made this scene recently for a Media Arts class
-            assignment!
+            I learned Blender and make my own 3D models for my projects! I also
+            made this scene recently for a Media Arts class assignment!
           </>
         ),
       },
