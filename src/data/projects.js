@@ -95,10 +95,10 @@ export const projects = [
     title: "BlindSight",
     date: "36 hour hackathon (september 2026)",
     summary:
-      "A haptic object detection belt for the visually impaired accompanied by an assitant mobile app to describe surroundings.",
+      "A haptic object detection belt for the visually impaired accompanied by an assistant mobile app to describe surroundings.",
     tags: { electronics: "blue", ai: "lavender" },
     description: [
-      "A haptic object detection belt for the visually impaired accompanied by an assitant mobile app to describe surroundings. Programmed, designed and built in 36 hours for HackTheNorth 2026!",
+      "A haptic object-detection belt for the visually impaired, paired with an assistant mobile app that describes the surroundings. Programmed, designed and built in 36 hours for HackTheNorth 2026!",
       "BlindSight keeps you safe by detecting obstacles and producing dynamic haptic feedback in the direction of the obstacle. You can also ask the assistant mobile app anything about your surroundings and it will reply aloud in a natural voice. Built for safer navigation!",
     ],
     links: [
